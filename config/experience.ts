@@ -1,0 +1,30 @@
+export const settings = {
+  projectName: "Just Lillies",
+  hint: "Enter your PIN",
+  button: "Tap to bloom",
+  error: "Please try again.",
+  note: [
+    "A little reminder that you deserve",
+    "beautiful things too.",
+    "Hope these made you smile. ♡",
+  ],
+  signature: "— Moulik",
+  audioEnabled: false,
+  audioStartTime: 0,
+  animationDuration: 30,
+  volume: 0.75,
+  fadeInDuration: 0.4,
+  fadeOutDuration: 1.2,
+  showPhotoOnMobile: true,
+  hidePhotoDuringExploration: true,
+  particleDensity: 1,
+  textStride: 31,
+  flowers: [
+    // x,y,z, normal x,y,z, radius multiplier, start seconds, final opening
+    [0, 1.32, 0.22, 0, 0.55, 1, 1, 12, 1],
+    [-1.16, -0.11, 0.85, -0.57, 0.45, 0.85, 0.91, 14, 1],
+    [1.23, -0.35, 0.85, 0.65, 0.87, 0.52, 0.89, 20, 0.5],
+    [-1.34, 1.48, -1.01, -0.76, 0.88, -0.47, 0.91, 16, 0.91],
+    [1.38, 1.34, -0.88, 0.79, 0.83, -0.38, 0.92, 18, 0.97],
+  ],
+};
